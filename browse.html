@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StreamVault - Browse</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 40px auto; background: #141414; color: white; }
+        h1 { color: #e50914; }
+        input, select { padding: 8px; background: #333; border: none; color: white; border-radius: 4px; }
+        button { padding: 8px 16px; background: #e50914; color: white; border: none; border-radius: 4px; cursor: pointer; }
+        a { color: #e50914; }
+    </style>
+</head>
+<body>
+    <h1>StreamVault - Browse</h1>
+    <form method="GET" action="/browse">
+        Search: <input name="search" placeholder="Title...">
+        Genre: <select name="genre">
+            <option value="">All Genres</option>
+            <option value="Action">Action</option>
+            <option value="Drama">Drama</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Thriller">Thriller</option>
+        </select>
+        <button type="submit">Search</button>
+    </form>
+    <hr>
+    <p><i>Results will load from the database when the server is running.</i></p>
+    <p><a href="/dashboard.html">My Dashboard</a> | <a href="/login.html">Logout</a></p>
+</body>
+</html>
